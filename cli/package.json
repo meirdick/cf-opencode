@@ -1,6 +1,6 @@
 {
   "name": "cf-opencode",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "OpenCode workspaces on Cloudflare Containers, in your own account. One command to connect.",
   "license": "Apache-2.0",
   "type": "module",
@@ -31,7 +31,7 @@
     "prepack": "node scripts/sync-templates.mjs && tsc -p tsconfig.build.json"
   },
   "dependencies": {
-    "wrangler": "4.156.0"
+    "wrangler": "4.174.0"
   },
   "devDependencies": {
     "@types/node": "^26.6.6"

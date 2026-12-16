@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.1 (2026-12-16)
+
+The CLI pins wrangler 4.174.0.
+
 ## 0.3.0 (2026-11-16)
 
 From a first long run of handed-off tasks: several workspaces, with the laptop closed.
