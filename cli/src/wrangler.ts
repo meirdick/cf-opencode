@@ -90,7 +90,7 @@ export const TIMEOUT_CODE = 124;
 export const TIMEOUT_MARK = "cf-opencode: stopped after";
 
 /** The wrangler version the CLI depends on (cli/package.json). */
-export const WRANGLER_PIN = "4.156.0";
+export const WRANGLER_PIN = "4.174.0";
 
 /** [command, ...prefix args] that runs the pinned wrangler. Prefers the CLI's own dependency over npx. */
 export function wranglerCommand(): [string, string[]] {
